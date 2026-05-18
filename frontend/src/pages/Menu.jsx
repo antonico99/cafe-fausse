@@ -1,22 +1,30 @@
 const menuData = {
   Starters: [
-    { name: 'Bruschetta', desc: 'Fresh tomatoes, basil, olive oil, and toasted baguette slices', price: '$8.50' },
-    { name: 'Caesar Salad', desc: 'Crisp romaine with homemade Caesar dressing', price: '$9.00' },
+    { name: 'Bruschetta', desc: 'Fresh tomatoes, basil, olive oil, and toasted baguette slices', price: 'CHF 14.00', image: '/images/menu-bruschetta.png' },
+    { name: 'Caesar Salad', desc: 'Crisp romaine with homemade Caesar dressing and shaved parmesan', price: 'CHF 16.00', image: '/images/menu-caesar-salad.png' },
+    { name: 'Beef Carpaccio', desc: 'Thinly sliced prime beef with truffle oil, capers, and rocket', price: 'CHF 22.00', image: '/images/menu-carpaccio.jpg' },
+    { name: 'Burrata', desc: 'Fresh burrata with heirloom tomatoes, basil oil, and sea salt', price: 'CHF 19.00', image: '/images/menu-burrata.png' },
   ],
   'Main Courses': [
-    { name: 'Grilled Salmon', desc: 'Served with lemon butter sauce and seasonal vegetables', price: '$22.00' },
-    { name: 'Ribeye Steak', desc: '12 oz prime cut with garlic mashed potatoes', price: '$28.00', image: '/images/gallery-ribeye-steak.webp' },
-    { name: 'Vegetable Risotto', desc: 'Creamy Arborio rice with wild mushrooms', price: '$18.00' },
+    { name: 'Grilled Salmon', desc: 'Atlantic salmon with lemon butter sauce and seasonal Swiss vegetables', price: 'CHF 38.00', image: '/images/menu-grilled-salmon.png' },
+    { name: 'Ribeye Steak', desc: '250g prime cut with garlic mashed potatoes and red wine jus', price: 'CHF 52.00', image: '/images/gallery-ribeye-steak.webp' },
+    { name: 'Vegetable Risotto', desc: 'Creamy Arborio rice with wild mushrooms and aged parmesan', price: 'CHF 32.00', image: '/images/menu-risotto.png' },
+    { name: 'Pan-Seared Duck Breast', desc: 'With cherry reduction, celeriac purée, and seasonal greens', price: 'CHF 46.00', image: '/images/menu-duck.png'},
+    { name: 'Black Truffle Pasta', desc: 'Fresh tagliatelle with black truffle, butter, and parmesan', price: 'CHF 42.00', image: '/images/menu-truffle-pasta.webp' },
   ],
   Desserts: [
-    { name: 'Tiramisu', desc: 'Classic Italian dessert with mascarpone', price: '$7.50' },
-    { name: 'Cheesecake', desc: 'Creamy cheesecake with berry compote', price: '$7.00' },
+    { name: 'Tiramisu', desc: 'Classic Italian dessert with mascarpone and espresso-soaked ladyfingers', price: 'CHF 14.00', image: '/images/menu-tiramisu.png' },
+    { name: 'Cheesecake', desc: 'Creamy cheesecake with Swiss berry compote', price: 'CHF 13.00', image: '/images/menu-cheesecake.png' },
+    { name: 'Chocolate Fondant', desc: 'Warm dark chocolate fondant with vanilla gelato', price: 'CHF 15.00', image: '/images/menu-chocolate-fondant.webp' },
+    { name: 'Panna Cotta', desc: 'Vanilla panna cotta with seasonal fruit coulis', price: 'CHF 12.00', image: '/images/menu-panna-cotta.webp' },
   ],
   Beverages: [
-    { name: 'Red Wine (Glass)', desc: 'A selection of Italian reds', price: '$10.00' },
-    { name: 'White Wine (Glass)', desc: 'Crisp and refreshing', price: '$9.00' },
-    { name: 'Craft Beer', desc: 'Local artisan brews', price: '$6.00' },
-    { name: 'Espresso', desc: 'Strong and aromatic', price: '$3.00' },
+    { name: 'Red Wine (Glass)', desc: 'Curated selection of Italian and Swiss reds', price: 'CHF 16.00'},
+    { name: 'White Wine (Glass)', desc: 'Crisp Swiss Chasselas or Italian Pinot Grigio', price: 'CHF 15.00' },
+    { name: 'Champagne (Glass)', desc: 'Premium Champagne to celebrate any occasion', price: 'CHF 22.00' },
+    { name: 'Craft Beer', desc: 'Local Zürich artisan brews', price: 'CHF 9.00' },
+    { name: 'Espresso', desc: 'Strong and aromatic Italian roast', price: 'CHF 5.00' },
+    { name: 'Still / Sparkling Water', desc: 'Swiss mountain spring water', price: 'CHF 6.00' },
   ],
 }
 

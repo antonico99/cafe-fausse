@@ -9,7 +9,7 @@ function AboutUs() {
       <section className="about-section">
         <div className="about-text">
           <h2>About Café Fausse</h2>
-          <p>Founded in 2010 by Chef Antonio Rossi and restaurateur Maria Lopez, Café Fausse blends traditional Italian flavors with modern culinary innovation. Our mission is to provide an unforgettable dining experience that reflects both quality and creativity.</p>
+          <p>Founded in 2010 by Chef Antonio Rossi and restaurateur Maria Lopez, Café Fausse brings traditional Italian flavors and modern culinary innovation to the hearth of Zurich. Our mission is to provide an unforgettable dining experience that reflects both quality and creativity.</p>
           <p>Every dish on our menu is crafted using locally sourced, seasonal ingredients, prepared with techniques that honor tradition while embracing contemporary gastronomy. We believe that exceptional food is only part of the experience — our warm, elegant atmosphere and attentive service complete the picture.</p>
         </div>
         <div className="about-image">
@@ -23,7 +23,7 @@ function AboutUs() {
           <div className="founder-card">
             <div className="founder-avatar">AR</div>
             <h3>Chef Antonio Rossi</h3>
-            <p>A native of Florence, Italy, Chef Antonio trained at some of Europe's most prestigious culinary institutions before bringing his vision of refined Italian cuisine to Washington, DC. His philosophy centers on simplicity, quality, and respect for ingredients.</p>
+            <p>A native of Florence, Italy, Chef Antonio trained at some of Europe's most prestigious culinary institutions before bringing his vision of refined Italian cuisine to Zurich, Switzerland. His philosophy centers on simplicity, quality, and respect for ingredients.</p>
           </div>
           <div className="founder-card">
             <div className="founder-avatar">ML</div>

@@ -32,7 +32,7 @@ function Home() {
       <section className="hero" style={{ backgroundImage: "url('/images/home-cafe-fausse.webp')" }}>
         <div className="hero-overlay">
           <h1>Café Fausse</h1>
-          <p>An unforgettable fine dining experience in Washington, DC</p>
+          <p>An unforgettable fine dining experience in Zurich, Switzerland</p>
           <Link to="/reservations" className="btn-primary">Reserve a Table</Link>
         </div>
       </section>
@@ -41,11 +41,11 @@ function Home() {
       <section className="info-strip">
         <div className="info-item">
           <h3>📍 Address</h3>
-          <p>1234 Culinary Ave, Suite 100<br />Washington, DC 20002</p>
+          <p>Bahnhofstrasse 42, 8001<br />Zurich, Switzerland</p>
         </div>
         <div className="info-item">
           <h3>📞 Phone</h3>
-          <p>(202) 555-4567</p>
+          <p>+41 44 555 42 42</p>
         </div>
         <div className="info-item">
           <h3>🕐 Hours</h3>

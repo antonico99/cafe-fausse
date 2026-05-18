@@ -6,10 +6,20 @@ const timeSlots = [
   '19:30', '20:00', '20:30', '21:00', '21:30'
 ]
 
+const days = Array.from({length: 31}, (_, i) => String(i + 1).padStart(2, '0'))
+const months = [
+  {value: '01', label: 'January'}, {value: '02', label: 'February'},
+  {value: '03', label: 'March'}, {value: '04', label: 'April'},
+  {value: '05', label: 'May'}, {value: '06', label: 'June'},
+  {value: '07', label: 'July'}, {value: '08', label: 'August'},
+  {value: '09', label: 'September'}, {value: '10', label: 'October'},
+  {value: '11', label: 'November'}, {value: '12', label: 'December'},
+]
+const years = Array.from({length: 3}, (_, i) => String(new Date().getFullYear() + i))
+
 function Reservations() {
-  const today = new Date().toISOString().split('T')[0]
   const [form, setForm] = useState({
-    name: '', email: '', phone: '', date: '', time: '', guests: '2', newsletter: false
+    name: '', email: '', phone: '', day: '', month: '', year: '', time: '', guests: '2', newsletter: false
   })
   const [message, setMessage] = useState('')
   const [error, setError] = useState('')
@@ -24,7 +34,7 @@ function Reservations() {
     e.preventDefault()
     setMessage('')
     setError('')
-    if (!form.name || !form.email || !form.date || !form.time || !form.guests) {
+    if (!form.name || !form.email || !form.day || !form.month || !form.year || !form.time || !form.guests) {
       setError('Please fill in all required fields.')
       return
     }
@@ -34,7 +44,7 @@ function Reservations() {
     }
     setLoading(true)
     try {
-      const timeSlot = `${form.date}T${form.time}:00`
+      const timeSlot = `${form.year}-${form.month}-${form.day}T${form.time}:00`
       const res = await axios.post('http://127.0.0.1:5000/api/reservations', {
         name: form.name,
         email: form.email,
@@ -44,7 +54,7 @@ function Reservations() {
         newsletter: form.newsletter
       })
       setMessage(`${res.data.message} You've been assigned Table ${res.data.table_number}.`)
-      setForm({ name: '', email: '', phone: '', date: '', time: '', guests: '2', newsletter: false })
+      setForm({ name: '', email: '', phone: '', day: '', month: '', year: '', time: '', guests: '2', newsletter: false })
     } catch (err) {
       setError(err.response?.data?.error || 'Something went wrong. Please try again.')
     } finally {
@@ -73,7 +83,7 @@ function Reservations() {
           <div className="form-row">
             <div className="form-group">
               <label>Phone Number (optional)</label>
-              <input name="phone" value={form.phone} onChange={handleChange} placeholder="(202) 555-0000" />
+              <input name="phone" value={form.phone} onChange={handleChange} placeholder="+41 xx xxx xx xx" />
             </div>
             <div className="form-group">
               <label>Number of Guests *</label>
@@ -85,7 +95,23 @@ function Reservations() {
           <div className="form-row">
             <div className="form-group">
               <label>Date *</label>
-              <input name="date" type="date" value={form.date} onChange={handleChange} min={today} required />
+              <div style={{display: 'flex', gap: '0.5rem'}}>
+                <select name="day" value={form.day} onChange={handleChange} required
+                  style={{flex: 1, padding: '0.75rem 0.5rem', border: '1px solid #ccc', fontFamily: 'Georgia, serif', fontSize: '1rem', background: 'white', color: '#333'}}>
+                  <option value="">Day</option>
+                  {days.map(d => <option key={d} value={d}>{d}</option>)}
+                </select>
+                <select name="month" value={form.month} onChange={handleChange} required
+                  style={{flex: 2, padding: '0.75rem 0.5rem', border: '1px solid #ccc', fontFamily: 'Georgia, serif', fontSize: '1rem', background: 'white', color: '#333'}}>
+                  <option value="">Month</option>
+                  {months.map(m => <option key={m.value} value={m.value}>{m.label}</option>)}
+                </select>
+                <select name="year" value={form.year} onChange={handleChange} required
+                  style={{flex: 1, padding: '0.75rem 0.5rem', border: '1px solid #ccc', fontFamily: 'Georgia, serif', fontSize: '1rem', background: 'white', color: '#333'}}>
+                  <option value="">Year</option>
+                  {years.map(y => <option key={y} value={y}>{y}</option>)}
+                </select>
+              </div>
             </div>
             <div className="form-group">
               <label>Time *</label>
